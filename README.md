@@ -19,7 +19,7 @@ WM         : Niri
 ![Arch Linux](https://img.shields.io/badge/Arch_Linux-161B22?style=for-the-badge&logo=archlinux)
 ![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git)
 ![SQLite](https://img.shields.io/badge/SQLite-161B22?style=for-the-badge&logo=sqlite)
-![cpp]
+![C++](https://img.shields.io/badge/C++-161B22?style=for-the-badge&logo=cplusplus)
 
 ## Current Projects
 
