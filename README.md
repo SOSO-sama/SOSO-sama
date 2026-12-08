@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=DE98DA&center=true&vCenter=true&width=600&lines=Welcome+to+SOSO's+world;Sound+%C3%97+Code+%C3%97+Perception;Computer+Music+%26+AI;Arch+Linux+Enthusiast" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=DE98DA&center=true&vCenter=true&width=600&lines=%28%E2%89%A7%E2%96%BD%E2%89%A6%29+Welcome+to+SOSO%27s+world;Sound+%C3%97+Code+%C3%97+Perception;Computer+Music+%26+AI;Arch+Linux+Enthusiast" />
 </div>
 # 「 SOSO-sama 」
 
