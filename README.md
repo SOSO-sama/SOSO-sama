@@ -14,6 +14,8 @@ Role       : Composer / Developer
 Research   : Computer Music, AI,Aspiring Backend Engineer
 OS         : Arch Linux / macOS
 WM         : Niri
+
+TOKYO UNIVERSITY OF THE ARTS. EN/JA/ZH
 ```
 
 ## Tech Stack
