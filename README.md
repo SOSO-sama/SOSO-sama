@@ -8,29 +8,15 @@
 ## About Me
 
 ```text
-Computer Music Researcher · Composer · Developer
+Hi, I'm SOSO-sama!
 
-Currently conducting research at Tokyo University of the Arts, exploring the intersection of music, artificial intelligence, and human-computer interaction.
+Composer | Developer | Researcher | Linux Enthusiast
 
-Research Interests
+I'm a composer, developer, and researcher currently studying music and computer technology at Tokyo University of the Arts.
 
-Computer Music & Electronic Music
+I'm passionate about emerging technologies, programming, Linux, and open-source software. If you share the same interests, feel free to explore my projects. I would really appreciate your support!
 
-Artificial Intelligence for Music
-
-Audiovisual Interaction
-
-Virtual Reality & Immersive Art
-
-Digital Signal Processing
-
-Technologies
-
-Python / C++
-
-Max/MSP / TouchDesigner
-
-Linux / Git / SQLite
+I mainly use Python, C++, and JavaScript. When creating interactive electronic music, I work with Max/MSP. I also share some of my custom Max/MSP objects here.
 
 Current Projects
 
@@ -40,7 +26,11 @@ sosoascii — An image-to-ASCII converter written in C++.
 
 sosoencode — A lightweight URL encoding tool written in Python.
 
+If you're interested in any of my projects, feel free to report bugs, improve the code, or add new features.
 
+Contributions are always welcome!
+
+Thank you for your support and collaboration!
 ```
 
 ## Tech Stack
