@@ -8,14 +8,39 @@
 ## About Me
 
 ```text
+Computer Music Researcher · Composer · Developer
 
-Name       : SOSO-sama
-Role       : Composer / Developer
-Research   : Computer Music, AI,Aspiring Backend Engineer
-OS         : Arch Linux / macOS
-WM         : Niri
+Currently conducting research at Tokyo University of the Arts, exploring the intersection of music, artificial intelligence, and human-computer interaction.
 
-TOKYO UNIVERSITY OF THE ARTS. EN/JA/ZH
+Research Interests
+
+Computer Music & Electronic Music
+
+Artificial Intelligence for Music
+
+Audiovisual Interaction
+
+Virtual Reality & Immersive Art
+
+Digital Signal Processing
+
+Technologies
+
+Python / C++
+
+Max/MSP / TouchDesigner
+
+Linux / Git / SQLite
+
+Current Projects
+
+sosonote — A terminal-based note-taking application.
+
+sosoascii — An image-to-ASCII converter written in C++.
+
+sosoencode — A lightweight URL encoding tool written in Python.
+
+
 ```
 
 ## Tech Stack
