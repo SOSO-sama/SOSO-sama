@@ -76,21 +76,9 @@ I also share some of my custom Max/MSP objects here.
 
 ---
 
-## 05 / Development Activity
 
-<div align="center">
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SOSO-sama&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Activity Graph" />
-  
-  <img src="https://github-readme-stats.vercel.app/api?username=SOSO-sama&show_icons=true&bg_color=0d1117&title_color=de98da&text_color=c9d1d9&icon_color=de98da&hide_border=true" width="48%" />
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SOSO-sama&layout=compact&bg_color=0d1117&title_color=de98da&text_color=c9d1d9&hide_border=true" width="48%" />
-
-</div>
-
----
-
-## 06 / Open Source
+## 05 / Open Source
 
 If you're interested in any of my projects, feel free to report bugs, improve the code, or add new features.
 
