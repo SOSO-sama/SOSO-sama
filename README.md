@@ -60,9 +60,6 @@ I also share some of my custom Max/MSP objects here.
 
 <div align="center">
 
-<a href="https://github.com/SOSO-sama/sosonote">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=SOSO-sama&repo=sosonote&bg_color=0d1117&title_color=de98da&text_color=c9d1d9&icon_color=de98da&border_color=443347" width="90%" />
-</a>
 
 <a href="https://github.com/SOSO-sama/sosoascii">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=SOSO-sama&repo=sosoascii&bg_color=0d1117&title_color=de98da&text_color=c9d1d9&icon_color=de98da&border_color=443347" width="90%" />
