@@ -80,8 +80,8 @@ I also share some of my custom Max/MSP objects here.
 
 <div align="center">
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SOSO-sama&bg_color=0d1117&color=de98da&line=de98da&point=ffffff&area=true&hide_border=true" width="100%" />
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SOSO-sama&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Activity Graph" />
+  
   <img src="https://github-readme-stats.vercel.app/api?username=SOSO-sama&show_icons=true&bg_color=0d1117&title_color=de98da&text_color=c9d1d9&icon_color=de98da&hide_border=true" width="48%" />
 
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SOSO-sama&layout=compact&bg_color=0d1117&title_color=de98da&text_color=c9d1d9&hide_border=true" width="48%" />
