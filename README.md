@@ -7,11 +7,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=DE98DA&center=true&vCenter=true&width=600&lines=%28%E2%89%A7%E2%96%BD%E2%89%A6%29+Welcome+to+SOSO%27s+world;Sound+%C3%97+Code+%C3%97+Perception;Computer+Music+%26+AI;Arch+Linux+Enthusiast" />
 </div>
 
-<h1 align="center">「 SOSO-sama 」</h1>
-
-<h4 align="center">
-Composer · Developer · Researcher · Linux Enthusiast
-</h4>
+<div align="center">
+  <img src="./assets/title.svg" width="100%" alt="SOSO-sama" />
+</div>
 
 <p align="center">
   <i>Sound, Code & Perception.</i>
@@ -20,8 +18,6 @@ Composer · Developer · Researcher · Linux Enthusiast
 ---
 
 ## 01 / About Me
-
-<img align="right" src="./assets/coding.gif" width="200" />
 
 Hi, I'm **SOSO-sama!** (≧▽≦)
 
@@ -45,9 +41,6 @@ I also share some of my custom Max/MSP objects here.
 - Virtual Reality
 - Digital Signal Processing
 
-<div align="center">
-  <img src="./assets/waveform.svg" width="100%" />
-</div>
 
 ---
 
