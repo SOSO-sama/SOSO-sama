@@ -86,7 +86,7 @@ Thank you for your support and collaboration!
 ---
 
 <div align="center">
-  <i>Between art, sound, and computation.</i>
+  <i>一緒に逃げよ！</i>
   <p>♡ Thanks for visiting my world ♡</p>
 </div>
 
