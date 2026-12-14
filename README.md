@@ -87,6 +87,7 @@ Thank you for your support and collaboration!
 
 <div align="center">
   <i>一緒に逃げよ！</i>
+  <i>my website https://soso-sama.github.io<i>
   <p>♡ Thanks for visiting my world ♡</p>
 </div>
 
